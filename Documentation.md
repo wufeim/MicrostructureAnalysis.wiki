@@ -1,7 +1,3 @@
-## About
-
-### Citation
-
 ## Installation
 
 ## Collect Features
